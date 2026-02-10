@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Events>
+  <Event>
+    <System>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2025-01-15T08:30:01"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">administrator</Data>
+      <Data Name="TargetDomainName">CORP</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="IpAddress">192.168.10.55</Data>
+      <Data Name="IpPort">49821</Data>
+      <Data Name="SubjectUserName">-</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2025-01-15T08:30:04"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">administrator</Data>
+      <Data Name="TargetDomainName">CORP</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="IpAddress">192.168.10.55</Data>
+      <Data Name="IpPort">49822</Data>
+      <Data Name="SubjectUserName">-</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2025-01-15T08:30:07"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">administrator</Data>
+      <Data Name="TargetDomainName">CORP</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="IpAddress">192.168.10.55</Data>
+      <Data Name="IpPort">49823</Data>
+      <Data Name="SubjectUserName">-</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2025-01-15T08:30:10"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">administrator</Data>
+      <Data Name="TargetDomainName">CORP</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="IpAddress">192.168.10.55</Data>
+      <Data Name="IpPort">49824</Data>
+      <Data Name="SubjectUserName">-</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2025-01-15T08:30:13"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">administrator</Data>
+      <Data Name="TargetDomainName">CORP</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="IpAddress">192.168.10.55</Data>
+      <Data Name="IpPort">49825</Data>
+      <Data Name="SubjectUserName">-</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2025-01-15T08:30:16"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">administrator</Data>
+      <Data Name="TargetDomainName">CORP</Data>
+      <Data Name="LogonType">3</Data>
+      <Data Name="IpAddress">192.168.10.55</Data>
+      <Data Name="IpPort">49826</Data>
+      <Data Name="SubjectUserName">-</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4624</EventID>
+      <TimeCreated SystemTime="2025-01-15T09:00:00"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">jdoe</Data>
+      <Data Name="TargetDomainName">CORP</Data>
+      <Data Name="LogonType">10</Data>
+      <Data Name="IpAddress">10.0.1.100</Data>
+      <Data Name="SubjectUserName">jdoe</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4672</EventID>
+      <TimeCreated SystemTime="2025-01-15T09:00:01"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="SubjectUserName">jdoe</Data>
+      <Data Name="SubjectDomainName">CORP</Data>
+      <Data Name="PrivilegeList">SeDebugPrivilege SeBackupPrivilege</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4720</EventID>
+      <TimeCreated SystemTime="2025-01-15T11:30:00"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">backdoor_user</Data>
+      <Data Name="TargetDomainName">CORP</Data>
+      <Data Name="SubjectUserName">compromised_admin</Data>
+      <Data Name="SubjectDomainName">CORP</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4732</EventID>
+      <TimeCreated SystemTime="2025-01-15T11:30:05"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">Administrators</Data>
+      <Data Name="MemberName">backdoor_user</Data>
+      <Data Name="SubjectUserName">compromised_admin</Data>
+      <Data Name="SubjectDomainName">CORP</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>7045</EventID>
+      <TimeCreated SystemTime="2025-01-15T11:35:00"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="ServiceName">SuspiciousService</Data>
+      <Data Name="ImagePath">C:\Windows\Temp\payload.exe</Data>
+      <Data Name="SubjectUserName">compromised_admin</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <EventID>4624</EventID>
+      <TimeCreated SystemTime="2025-01-16T02:15:00"/>
+      <Computer>DC01.corp.local</Computer>
+    </System>
+    <EventData>
+      <Data Name="TargetUserName">backdoor_user</Data>
+      <Data Name="TargetDomainName">CORP</Data>
+      <Data Name="LogonType">10</Data>
+      <Data Name="IpAddress">85.214.132.117</Data>
+      <Data Name="SubjectUserName">backdoor_user</Data>
+    </EventData>
+  </Event>
+</Events>

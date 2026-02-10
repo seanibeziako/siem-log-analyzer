@@ -1,0 +1,30 @@
+Jan 15 08:23:01 webserver01 sshd[12345]: Accepted password for admin from 10.0.1.50 port 22 ssh2
+Jan 15 08:45:12 webserver01 sshd[12346]: Failed password for root from 192.168.1.100 port 55231 ssh2
+Jan 15 08:45:15 webserver01 sshd[12347]: Failed password for root from 192.168.1.100 port 55232 ssh2
+Jan 15 08:45:18 webserver01 sshd[12348]: Failed password for root from 192.168.1.100 port 55233 ssh2
+Jan 15 08:45:21 webserver01 sshd[12349]: Failed password for root from 192.168.1.100 port 55234 ssh2
+Jan 15 08:45:24 webserver01 sshd[12350]: Failed password for root from 192.168.1.100 port 55235 ssh2
+Jan 15 08:45:27 webserver01 sshd[12351]: Failed password for root from 192.168.1.100 port 55236 ssh2
+Jan 15 08:45:30 webserver01 sshd[12352]: Failed password for root from 192.168.1.100 port 55237 ssh2
+Jan 15 08:45:33 webserver01 sshd[12353]: Failed password for root from 192.168.1.100 port 55238 ssh2
+Jan 15 09:01:44 webserver01 kernel: TCP: Possible SYN flooding on port 80. Sending cookies.
+Jan 15 09:15:02 webserver01 sshd[12400]: Accepted publickey for deploy from 10.0.1.55 port 44231 ssh2
+Jan 15 10:30:15 dbserver01 sshd[8801]: Failed password for invalid user test from 203.0.113.42 port 39201 ssh2
+Jan 15 10:30:18 dbserver01 sshd[8802]: Failed password for invalid user admin from 203.0.113.42 port 39202 ssh2
+Jan 15 10:30:21 dbserver01 sshd[8803]: Failed password for invalid user guest from 203.0.113.42 port 39203 ssh2
+Jan 15 10:30:24 dbserver01 sshd[8804]: Failed password for invalid user oracle from 203.0.113.42 port 39204 ssh2
+Jan 15 10:30:27 dbserver01 sshd[8805]: Failed password for invalid user postgres from 203.0.113.42 port 39205 ssh2
+Jan 15 10:30:30 dbserver01 sshd[8806]: Failed password for invalid user mysql from 203.0.113.42 port 39206 ssh2
+Jan 15 11:00:00 dbserver01 sudo: jsmith : TTY=pts/0 ; PWD=/home/jsmith ; USER=root ; COMMAND=/bin/bash
+Jan 15 11:05:22 dbserver01 su: pam_unix(su:session): session opened for user root by jsmith(uid=1001)
+Jan 15 14:20:33 webserver01 sshd[13001]: Accepted password for admin from 10.0.1.50 port 22 ssh2
+Jan 15 22:15:44 webserver01 sshd[13500]: Accepted password for admin from 85.214.132.117 port 44821 ssh2
+Jan 15 23:45:01 dbserver01 sshd[9100]: Accepted password for dbadmin from 172.16.0.25 port 52100 ssh2
+Jan 16 02:30:15 webserver01 sshd[14001]: Failed password for root from 45.33.32.156 port 61234 ssh2
+Jan 16 02:30:18 webserver01 sshd[14002]: Failed password for root from 45.33.32.156 port 61235 ssh2
+Jan 16 02:30:21 webserver01 sshd[14003]: Failed password for root from 45.33.32.156 port 61236 ssh2
+Jan 16 02:30:24 webserver01 sshd[14004]: Failed password for root from 45.33.32.156 port 61237 ssh2
+Jan 16 02:30:27 webserver01 sshd[14005]: Failed password for root from 45.33.32.156 port 61238 ssh2
+Jan 16 02:30:30 webserver01 sshd[14006]: Failed password for root from 45.33.32.156 port 61239 ssh2
+Jan 16 02:31:00 webserver01 sshd[14007]: Accepted password for root from 45.33.32.156 port 61240 ssh2
+Jan 16 03:00:00 webserver01 sshd[14100]: session opened for user root by root(uid=0)
